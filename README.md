@@ -85,10 +85,45 @@ flowchart LR
 
 ---
 
-## 📦 Featured Projects
+## 🧪 Run-It-Yourself Projects
+
+Public, fully reproducible versions of the patterns I build in production. Each one starts with **one command**, has an architecture diagram, explains its design choices, trade-offs and scaling plan, and includes screenshots from a real run.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### [🛰️ IoT Telemetry Pipeline](https://github.com/crypticwisdom/iot-pipeline)
+Batch pipeline over **321k readings**: deterministic deduplication, late and out-of-order data, **4 anomaly rules** (incl. rolling 5σ spikes) and **trapezoidal-integration billing**. Matches ground truth exactly, **checked in CI**.
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/-pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Parquet](https://img.shields.io/badge/-Parquet-50ABF1?style=flat-square) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+</td>
+<td width="33%" valign="top">
+
+### [📡 NiFi → Kafka Streaming](https://github.com/crypticwisdom/nifi-kafka-streaming)
+Streaming ingestion with the **NiFi flow deployed as code** through the REST API. Cleans and filters records with SQL and publishes JSON events to a partitioned Kafka topic **exactly once per file**, with dead-letter handling.
+
+![NiFi](https://img.shields.io/badge/-NiFi-728E9B?style=flat-square) ![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+</td>
+<td width="33%" valign="top">
+
+### [🏞️ NiFi → MinIO → Spark Lakehouse](https://github.com/crypticwisdom/nifi-spark-minio-etl)
+Local lakehouse: NiFi lands Parquet in a **raw zone**, then a Spark job cleans, imputes and enriches it into **Delta Lake** tables in the **clean zone**. Buckets, flow and job are all set up as code.
+
+![NiFi](https://img.shields.io/badge/-NiFi-728E9B?style=flat-square) ![MinIO](https://img.shields.io/badge/-MinIO-C72E49?style=flat-square&logo=minio&logoColor=white) ![Spark](https://img.shields.io/badge/-Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Delta Lake](https://img.shields.io/badge/-Delta%20Lake-00ADD4?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📦 Production Work
 
 > 🔒 Production systems and source code live in private GitLab repositories under NDA.
-> Happy to walk through architecture, design decisions and trade-offs in an interview.
+> The projects above show the same patterns in public, and I'm happy to walk through the production architecture, design decisions and trade-offs in an interview.
 
 <table>
 <tr>
