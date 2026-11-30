@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f2027"/>
+      <stop offset="0.5" stop-color="#203a43"/>
+      <stop offset="1" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2C9FD9"/>
+      <stop offset="1" stop-color="#2EA44F"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 0 H1200 V190 C1000 240 800 150 600 195 C400 240 200 160 0 200 Z" fill="url(#g)"/>
+  <path d="M0 200 C200 160 400 240 600 195 C800 150 1000 240 1200 190" fill="none" stroke="url(#accent)" stroke-width="3" opacity="0.8"/>
+  <text x="600" y="100" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700">Wisdom Nwachukwu Ndubuisi</text>
+  <text x="600" y="145" text-anchor="middle" fill="#cfe8f5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" letter-spacing="1">Senior Data Engineer  •  Real-Time Streaming &amp; Lakehouse Architecture</text>
+</svg>
