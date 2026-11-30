@@ -94,7 +94,7 @@ Public, fully reproducible versions of the patterns I build in production. Each 
 <td width="33%" valign="top">
 
 ### [🛰️ IoT Telemetry Pipeline](https://github.com/crypticwisdom/iot-pipeline)
-Batch pipeline over **321k readings**: deterministic deduplication, late and out-of-order data, **4 anomaly rules** (incl. rolling 5σ spikes) and **trapezoidal-integration billing**. Matches ground truth exactly, **checked in CI**.
+Batch pipeline over **321k readings**: deterministic deduplication, late and out-of-order data, **4 anomaly rules** (incl. rolling 5σ spikes) and **trapezoidal-integration billing**. Deterministic results, **regression-checked in CI**.
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/-pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Parquet](https://img.shields.io/badge/-Parquet-50ABF1?style=flat-square) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
