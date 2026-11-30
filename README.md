@@ -1,6 +1,6 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Wisdom%20Nwachukwu%20Ndubuisi&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Senior%20Data%20Engineer%20%E2%80%A2%20Real-Time%20Streaming%20%26%20Lakehouse%20Architecture&descAlignY=58&descSize=16" alt="Wisdom Nwachukwu Ndubuisi — Senior Data Engineer"/>
+  <img src="assets/header.svg" alt="Wisdom Nwachukwu Ndubuisi — Senior Data Engineer" width="100%"/>
 </p>
 
 <p align="center">
@@ -196,5 +196,5 @@ I'm **open to remote Senior Data Engineering roles** — streaming platforms, la
 <!-- - 📱 Phone: +2348168317307 -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer"/>
+  <img src="assets/footer.svg" alt="" width="100%"/>
 </p>
